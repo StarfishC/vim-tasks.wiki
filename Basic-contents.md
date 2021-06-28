@@ -2,6 +2,7 @@
 
 - [ ] support terminal
 - [ ] support quickfix
+- [x] support parallel/sequent/continuous tasks (Now available only to floaterm)
 - [x] support [vim-floaterm][1]
 - [x] support [LeaderF][2]
 
