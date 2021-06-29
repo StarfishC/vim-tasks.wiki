@@ -95,6 +95,8 @@ endfunction
 }
 ```
 
+> Note: all predefinedvars has been replaced corresponding contents.
+
 [1]: https://github.com/voldikss/vim-floaterm
 [2]: https://github.com/voldikss/vim-floaterm#options
 [3]: https://github.com/Yggdroot/LeaderF
