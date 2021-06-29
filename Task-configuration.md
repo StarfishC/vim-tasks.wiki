@@ -7,6 +7,11 @@ Like VSCode, Tasksystem uses `json` file to configure your tasks.Similarly,you c
 }
 ```
 
+`Json` default task name and location:
+
+local: `.tasks.json` in your project root  
+global: `tasks.json` in your `~/.vim` for vim and `~/.config/nvim` for nvim
+
 When you change your tasks file,you don't need to restart your (neo)vim.
 
 ## Predefinedvars
