@@ -58,7 +58,7 @@ interface BaseTaskConfiguration {
    * Valid options: ['floaterm', 'terminal', 'ex']
    * - 'floaterm': execute your task in $shell using vim-floaterm
    * - 'terminal': execute your task in $shell using vim's terminal (can't be available now)
-   * - 'Ex': execute your task in vim's cmdline (ex mode)
+   * - 'ex': execute your task in vim's cmdline (ex mode)
    */
   type: string;
 
