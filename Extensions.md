@@ -1,6 +1,6 @@
 ## [vim-floaterm][1]
 
-Run your task using vim-floaterm.If you want to use floaterm's options you can put these options to json's `options`.If you don't set floaterm's options in tasks.json, when you start a task, it's settings depend on [vim-floaterm options][2]
+Run your task using **vim-floaterm**.If you want to use floaterm's options you can put these options to json's `options`.If you don't set floaterm's options in tasks.json, when you start a task, it's settings depend on [vim-floaterm options][2]
 
 **Example:**
 
@@ -39,7 +39,7 @@ If `panel = 'shared'` then it uses **`:FloatermNew!`** to create a terminal so t
 If you want to list tasks using **LeaderF**, you need configure the following option in your `vimrc`(or `init.vim`)
 
 ```vim
-let g:tasksystem_listLeaderF = 1
+let g:tasksystem_usingLeaderF = 1
 ```
 
 Using  **`:LeaderfTask`** or **`:Leaderf --nowrap task`** to start
