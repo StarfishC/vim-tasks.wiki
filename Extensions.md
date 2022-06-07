@@ -31,7 +31,7 @@ Run your task using **vim-floaterm**.If you want to use floaterm's options you c
 
 **Command:**
 
-If `panel != 'shared'`, **`:Tasksystem[!] taskname`** will start by **`:FloatermNew[!]`**  
+If `panel != 'shared'`, **`:TaskRun[!] taskname`** will start by **`:FloatermNew[!]`**  
 If `panel = 'shared'` then it uses **`:FloatermNew!`** to create a terminal so that it can be reused again
 
 ## [LeaderF][3]
@@ -39,7 +39,7 @@ If `panel = 'shared'` then it uses **`:FloatermNew!`** to create a terminal so t
 If you want to list tasks using **LeaderF**, you need configure the following option in your `vimrc`(or `init.vim`)
 
 ```vim
-let g:tasksystem_usingLeaderF = 1
+g:Tasks_UsingLeaderF = 1
 ```
 
 Using  **`:LeaderfTask`** or **`:Leaderf --nowrap task`** to start
@@ -59,16 +59,16 @@ noremap <leader>fr :Leaderf --nowrap task<CR>
 Tasksystem can support you to customize your own runner, e.g:floaterm
 
 ```vim
-let g:tasksystem_extensionsRunner = get(g:, 'tasksystem_extensionsRunner', {})
-let g:tasksystem_extensionsRunner.floaterm = function('Myrunner')
+g:Tasks_ExtensionsRunner = get(g:, 'tasksystem_extensionsRunner', {})
+g:Tasks_ExtensionsRunner.floaterm = Myrunner
 
-function! Myrunner(bang, opts) abort
+def Myrunner(bang: bool, opts: dict<any>)
     " a:bang is v:true or v:false
     " a:opts is a dict
-endfunction
+enddef
 ```
 
-`a:opts` have the necessary options for a task, see the `TaskDescription` of [Task Options](https://github.com/caoshenghui/tasksystem/wiki/Task-configuration#Options).Example:
+`a:opts` have the necessary options for a task, see the `TaskDescription` of [Task Options](https://github.com/caoshenghui/vim-tasks/wiki/Task-configuration#Options).Example:
 
 ```jsonc
 {
