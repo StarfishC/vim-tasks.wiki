@@ -8,14 +8,14 @@
 
 ## Instruction
 
-VSCode uses a `.vscode/tasks.json` file to define project specific tasks. Similar, Tasksystem uses a `.tasks.json` file in your project folders for local tasks and uses `~/.vim/tasks.json` for vim( or `~/.config/nvim/tasks.json` for neovim) to define global tasks for generic projects.
+VSCode uses a `.vscode/tasks.json` file to define project specific tasks. Similar, **Tasks** uses a `.tasks.json` file in your project folders for local tasks and uses `~/.vim/tasks.json` for vim( or `~/.config/nvim/tasks.json` for neovim) to define global tasks for generic projects.
 
 ## Installtion
 
 For [vim-plug][3]
 
 ```vim
-Plug 'caoshenghui/tasksystem'
+Plug 'caoshenghui/vim-tasks'
 Plug 'voldikss/vim-floaterm'
 ```
 
