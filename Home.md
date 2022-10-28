@@ -9,7 +9,7 @@
 - [Commands](https://github.com/caoshenghui/vim-tasks/wiki/Vim-configuration#Commands)
 - [Variables](https://github.com/caoshenghui/vim-tasks/wiki/Vim-configuration#Variables)
 
-## [Task configuration](https://github.com/vim-tasks/tasksystem/wiki/Task-configuration)
+## [Task configuration](https://github.com/caoshenghui/vim-tasks/tasksystem/wiki/Task-configuration)
 
 - [Predefinedvars](https://github.com/caoshenghui/vim-tasks/wiki/Task-configuration#Predefinedvars)
 - [Options](https://github.com/caoshenghui/vim-tasks/wiki/Task-configuration#Options)
