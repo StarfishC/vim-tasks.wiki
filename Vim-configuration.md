@@ -5,29 +5,29 @@
 Run a task called taskname.
 
 ```vim
-:TaskRun taskname
+:TaskRun[!] taskname
 ```
 
 ### Variables
 
 ```vim
 " Configure your global task file directory
-" Default: '~/.vim' for vim and '~/.config/nvim' for nvim
-g:Tasks_GlobalPath
+" Default: '~/.vim'
+g:TasksGlobalPath
 
 " Markers used to detect the project root directory
 " Default: ['.project', '.root', '.git', '.hg', '.svn']
-g:Tasks_RootMarkers
+g:TasksRootMarkers
 
 " Global task json file name
 " Default: 'tasks.json'
-g:Tasks_GlobalTasksName
+g:TasksGlobalTasksName
 
 " Local task json file name
 " Default: '.tasks.json'
-g:Tasks_LocalTasksName
+g:TasksLocalTasksName
 
 " Whether to list tasks using LeaderF
 " Default: 0
-g:Tasks_UsingLeaderF
+g:TasksUsingLeaderF
 ```
